@@ -1,0 +1,160 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+min-height:100vh;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:#111827;
+flex-wrap:wrap;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00c9a7;
+}
+
+/* Grid Layout */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:30px;
+padding:40px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+transform: translateY(-5px);
+transition:0.3s;
+}
+
+/* Form */
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:20px;
+}
+
+input,
+textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+input:focus,
+textarea:focus{
+outline:none;
+border:2px solid #00c9a7;
+}
+
+button{
+padding:15px;
+border:none;
+border-radius:10px;
+background:#00c9a7;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+letter-spacing:0.5px;
+}
+
+button:hover{
+background:#00b894;
+}
+
+/* To Do */
+
+.todo{
+display:flex;
+gap:10px;
+margin:20px 0;
+}
+
+#taskList{
+list-style:none;
+}
+
+#taskList li{
+background:#334155;
+padding:12px;
+margin-bottom:10px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.deleteBtn{
+background:red;
+padding:8px 12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+.container{
+padding:20px;
+}
+
+}
+
+
+.hero{
+text-align:center;
+padding:40px 20px;
+}
+
+.hero h1{
+font-size:clamp(28px,5vw,36px);
+margin-bottom:10px;
+}
+
+.hero p{
+color:#94a3b8;
+}
